@@ -1,6 +1,6 @@
 # DataTools
 ## Version 4.2
-### Memory and Hardware Interop Library
+## Memory and Hardware Interop Library
 
 An extensive memory and hardware abstraction and wrapper library featuring a number of unique and useful classes and structures built in Visual Basic .NET and MSIL for native Windows operating systems.
 
