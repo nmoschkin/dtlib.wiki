@@ -41,7 +41,7 @@
   - [Monitors Class](T_DataTools_Interop_Display_Monitors)
 - **[DataTools.Interop.Network Namespace](N_DataTools_Interop_Network)**
   - **[AdaptersCollection Class](T_DataTools_Interop_Network_AdaptersCollection)**
-  - [AdapterWrap.NetworkAdapter Class](T_DataTools_Interop_Network_AdapterWrap_NetworkAdapter)
+  - [NetworkAdapter Class](T_DataTools_Interop_Network_NetworkAdapter)
   - [IfDefApi Class](T_DataTools_Interop_Network_IfDefApi)
   - [NetInfoApi Class](T_DataTools_Interop_Network_NetInfoApi)
 - **[DataTools.Interop.Printers Namespace](N_DataTools_Interop_Printers)**
