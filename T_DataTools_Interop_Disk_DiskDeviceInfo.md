@@ -1,7 +1,7 @@
 # DiskDeviceInfo Class
  
 
-An object that represents a disk or volume device on the system.
+An object that represents a physical disk, virtual disk, or volume on the system.
 
 
 ## Inheritance Hierarchy
@@ -31,7 +31,7 @@ Initializes a new instance of the DiskDeviceInfo class</td></tr></table>&nbsp;
 
 ## Properties
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DataTools_Interop_Disk_DiskDeviceInfo_BackingStore">BackingStore</a></td><td>
-Contains a list of VHD/VHDX files that make up this virtual hard drive.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DataTools_Interop_DeviceInfo_BusType">BusType</a></td><td>
+Contains a list of VHD/VHDX files that make up a virtual hard drive.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DataTools_Interop_DeviceInfo_BusType">BusType</a></td><td>
 Returns the type of bus that the device is hosted on.
  (Inherited from <a href="T_DataTools_Interop_DeviceInfo">DeviceInfo</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DataTools_Interop_Disk_DiskDeviceInfo_Capabilities">Capabilities</a></td><td>
 Physical device capabilities.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DataTools_Interop_DeviceInfo_Characteristics">Characteristics</a></td><td>
