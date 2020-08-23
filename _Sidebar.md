@@ -8,6 +8,7 @@
   - [BitStreamShift Class](T_DataTools_BitStream_BitStreamShift)
   - [Crc32 Class](T_DataTools_BitStream_Crc32)
 - **[DataTools.Interop Namespace](N_DataTools_Interop)**
+  - **[DevEnumPublic Class](T_DataTools_Interop_DevEnumPublic)**
   - [DeviceInfo Class](T_DataTools_Interop_DeviceInfo)
   - [HardwareCollection Class](T_DataTools_Interop_HardwareCollection)
 - **[DataTools.Interop.Desktop Namespace](N_DataTools_Interop_Desktop)**
