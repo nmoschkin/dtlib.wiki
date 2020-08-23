@@ -1,4 +1,4 @@
-- **[Namespace Map](NamespaceMap)
+- **[Namespace Map](NamespaceMap)**
 - **[DataTools.Memory Namespace](N_DataTools_Memory)**
   - **[Blob Class](T_DataTools_Memory_Blob)**
   - **[MemPtr Structure](T_DataTools_Memory_MemPtr)**
