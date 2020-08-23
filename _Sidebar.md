@@ -4,7 +4,7 @@
   - **[SafePtr Class](T_DataTools_Memory_SafePtr)**
   - [StringBlob Class](T_DataTools_Memory_StringBlob)
   - [SwapStream Class](T_DataTools_Memory_SwapStream)
-- [DataTools.BitStream Namespace](N_DataTools_BitStream)
+- **[DataTools.BitStream Namespace](N_DataTools_BitStream)**
   - [BitStreamShift Class](T_DataTools_BitStream_BitStreamShift)
   - [Crc32 Class](T_DataTools_BitStream_Crc32)
 - **[DataTools.Interop Namespace](N_DataTools_Interop)**
