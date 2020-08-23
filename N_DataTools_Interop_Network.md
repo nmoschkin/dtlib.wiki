@@ -3,7 +3,7 @@
 ## Classes
 &nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_DataTools_Interop_Network_AdapterWrap_AdaptersCollection">AdapterWrap.AdaptersCollection</a></td><td>
 A managed observable collection wrapper of NetworkAdapter wrapper objects. This collection wraps the Windows Network Interface Api. All objects are thin wrappers around the original unmanaged memory objects.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_DataTools_Interop_Network_AdapterWrap_NetworkAdapter">AdapterWrap.NetworkAdapter</a></td><td>
-Managed wrapper class for the native network adapter information API.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_DataTools_Interop_Network_IfDefApi">IfDefApi</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_DataTools_Interop_Network_NetInfoApi">NetInfoApi</a></td><td /></tr></table>
+Managed wrapper class for the native network adapter information API.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_DataTools_Interop_Network_IfDefApi">IfDefApi</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_DataTools_Interop_Network_NetInfoApi">NetInfoApi</a></td><td>Retrieve information about the local network, users, and groups.</td></tr></table>
 
 ## Structures
 &nbsp;<table><tr><th></th><th>Structure</th><th>Description</th></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_DataTools_Interop_Network_IfDefApi_IP_ADAPTER_ADDRESSES">IfDefApi.IP_ADAPTER_ADDRESSES</a></td><td>
