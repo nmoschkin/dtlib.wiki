@@ -33,7 +33,7 @@ An extensive memory and hardware abstraction and wrapper library featuring a num
  - **[DataTools.Interop.Usb Namespace](https://github.com/nmoschkin/dtlib/wiki/N_DataTools_Interop_Usb)**
    - **[HidDeviceInfo Class](https://github.com/nmoschkin/dtlib/wiki/T_DataTools_Interop_Usb_HidDeviceInfo)**
  - **[DataTools.Strings Namespace](https://github.com/nmoschkin/dtlib/wiki/N_DataTools_Strings)**
- - **[DataTools.SystemInfo Namespace](https://github.com/nmoschkin/dtlib/wiki/N_DataTools_SystemInformation)**
+ - **[DataTools.SystemInformation Namespace](https://github.com/nmoschkin/dtlib/wiki/N_DataTools_SystemInformation)**
    - **[SysInfo Class](https://github.com/nmoschkin/dtlib/wiki/T_DataTools_SystemInformation_SysInfo)**
 
 ## Individual Libraries
