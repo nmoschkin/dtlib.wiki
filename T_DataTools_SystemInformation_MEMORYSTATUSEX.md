@@ -38,7 +38,7 @@ Length of this structure</td></tr><tr><td>![Public field](media/pubfield.gif "Pu
 Memory load</td></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_DataTools_SystemInformation_MEMORYSTATUSEX_ullAvailExtendedVirtual">ullAvailExtendedVirtual</a></td><td>
 Available extended virtual memory</td></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_DataTools_SystemInformation_MEMORYSTATUSEX_ullAvailPageFile">ullAvailPageFile</a></td><td>
 Available paging file capacity</td></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_DataTools_SystemInformation_MEMORYSTATUSEX_ullAvailPhys">ullAvailPhys</a></td><td>
-Total available memroy on the machine</td></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_DataTools_SystemInformation_MEMORYSTATUSEX_ullAvailVirtual">ullAvailVirtual</a></td><td>
+Total available memory on the machine</td></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_DataTools_SystemInformation_MEMORYSTATUSEX_ullAvailVirtual">ullAvailVirtual</a></td><td>
 Available virtual memory</td></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_DataTools_SystemInformation_MEMORYSTATUSEX_ullTotalPageFile">ullTotalPageFile</a></td><td>
 Total paging file capacity</td></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_DataTools_SystemInformation_MEMORYSTATUSEX_ullTotalPhys">ullTotalPhys</a></td><td>
 Total physical memory on the machine</td></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_DataTools_SystemInformation_MEMORYSTATUSEX_ullTotalVirtual">ullTotalVirtual</a></td><td>
