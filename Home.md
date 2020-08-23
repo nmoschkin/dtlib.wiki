@@ -25,18 +25,37 @@ This module is of more universal appeal to all .NET developers, regardless of th
 
 The best place to start for this namespace is the **[DevEnumPublic](https://github.com/nmoschkin/dtlib/wiki/T_DataTools_Interop_DevEnumPublic)** class.
 
- ### Quick Links:
+ ### Important Namespaces and Classes:
  
- - **[DataTools.Interop Namespace](https://github.com/nmoschkin/dtlib/wiki/N_DataTools_Interop)**
-   - **[DataTools.Interop.DevEnumPublic Class](https://github.com/nmoschkin/dtlib/wiki/T_DataTools_Interop_DevEnumPublic)**
- - **[DataTools.Interop.Desktop Namespace](https://github.com/nmoschkin/dtlib/wiki/N_DataTools_Interop_Desktop)**
- - **[DataTools.Interop.Disk Namespace](https://github.com/nmoschkin/dtlib/wiki/N_DataTools_Interop_Disk)**
- - **[DataTools.Interop.Display Namespace](https://github.com/nmoschkin/dtlib/wiki/N_DataTools_Interop_Display)**
- - **[DataTools.Interop.Network Namespace](https://github.com/nmoschkin/dtlib/wiki/N_DataTools_Interop_Network)**
- - **[DataTools.Interop.Printers Namespace](https://github.com/nmoschkin/dtlib/wiki/N_DataTools_Interop_Printers)**
- - **[DataTools.Interop.Usb Namespace](https://github.com/nmoschkin/dtlib/wiki/N_DataTools_Interop_Usb)**
+- **[DataTools.Memory Namespace](N_DataTools_Memory)**
+  - **[Blob Class](T_DataTools_Memory_Blob)**
+  - **[MemPtr Structure](T_DataTools_Memory_MemPtr)**
+  - **[SafePtr Class](T_DataTools_Memory_SafePtr)**
+- **[DataTools.BitStream Namespace](N_DataTools_BitStream)**
+  - [Crc32 Class](T_DataTools_BitStream_Crc32)
+- **[DataTools.Interop Namespace](N_DataTools_Interop)**
+  - **[DevEnumPublic Class](T_DataTools_Interop_DevEnumPublic)**
+- **[DataTools.Interop.Desktop Namespace](N_DataTools_Interop_Desktop)**
+  - **[AllSystemFileTypes Class](T_DataTools_Interop_Desktop_AllSystemFileTypes)**
+  - **[FontInfo Class](T_DataTools_Interop_Desktop_FontInfo)**
+  - **[IconImage Class](T_DataTools_Interop_Desktop_IconImage)**
+  - **[Resources Class](T_DataTools_Interop_Desktop_Resources)**
+- **[DataTools.Interop.Disk Namespace](N_DataTools_Interop_Disk)**
+  - **[DiskDeviceInfo Class](T_DataTools_Interop_Disk_DiskDeviceInfo)**
+  - **[FSMonitor Class](T_DataTools_Interop_Disk_FSMonitor)**
+  - **[VirtualDisk Class](T_DataTools_Interop_Disk_VirtualDisk)**
+- **[DataTools.Interop.Display Namespace](N_DataTools_Interop_Display)**
+  - **[MonitorInfo Class](T_DataTools_Interop_Display_MonitorInfo)**
+- **[DataTools.Interop.Network Namespace](N_DataTools_Interop_Network)**
+  - **[AdapterWrap.AdaptersCollection Class](T_DataTools_Interop_Network_AdapterWrap_AdaptersCollection)**
+- **[DataTools.Interop.Printers Namespace](N_DataTools_Interop_Printers)**
+  - **[PrinterDeviceInfo Class](T_DataTools_Interop_Printers_PrinterDeviceInfo)**
+- **[DataTools.Interop.Usb Namespace](N_DataTools_Interop_Usb)**
+  - **[HidDeviceInfo Class](T_DataTools_Interop_Usb_HidDeviceInfo)**
+- **[DataTools.Strings Namespace](N_DataTools_Strings)**
+- **[DataTools.SystemInfo Namespace](N_DataTools_SystemInfo)**
+  - **[OSVERSIONINFOEX Structure](T_DataTools_SystemInfo_OSVERSIONINFOEX)**
 
- 
 ### __DTMath__
 
 DTMath is an extended miscellaneous mathemetics library, including working with polar coordinates and an extensive color space math calculation library. 
