@@ -21,10 +21,10 @@ Public Property Attributes As PrinterAttributes
 
 
 #### Property Value
-Type: PrinterAttributes<br />
+Type: <a href="T_DataTools_Interop_Printers_PrinterAttributes">PrinterAttributes</a><br />
 
 #### Return Value
-Type: PrinterAttributes<br />
+Type: <a href="T_DataTools_Interop_Printers_PrinterAttributes">PrinterAttributes</a><br />
 
 ## Remarks
 

@@ -9,7 +9,7 @@ Enumerates the groups on a system.
 
 **C#**<br />
 ``` C#
-public static NetInfoApi.GroupInfo2[] EnumGroups(
+public static GroupInfo2[] EnumGroups(
 	string computer
 )
 ```
@@ -18,7 +18,7 @@ public static NetInfoApi.GroupInfo2[] EnumGroups(
 ``` VB
 Public Shared Function EnumGroups ( 
 	computer As String
-) As NetInfoApi.GroupInfo2()
+) As GroupInfo2()
 ```
 
 
@@ -26,7 +26,7 @@ Public Shared Function EnumGroups (
 &nbsp;<dl><dt>computer</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">System.String</a><br />The computer to enumerate.</dd></dl>
 
 #### Return Value
-Type: <a href="T_DataTools_Interop_Network_NetInfoApi_GroupInfo2">NetInfoApi.GroupInfo2</a>[]<br />An array of GroupInfo2 structures.
+Type: <a href="T_DataTools_Interop_Network_GroupInfo2">GroupInfo2</a>[]<br />An array of GroupInfo2 structures.
 
 ## Remarks
 

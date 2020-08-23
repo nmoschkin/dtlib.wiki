@@ -1,0 +1,31 @@
+# NetworkAdapter.TunnelType Property 
+ 
+
+Tunnel type
+
+**Namespace:**&nbsp;<a href="N_DataTools_Interop_Network">DataTools.Interop.Network</a><br />**Assembly:**&nbsp;DTInterop (in DTInterop.dll) Version: 4.0.2015.905 (4.0.2015.905)
+
+## Syntax
+
+**C#**<br />
+``` C#
+[BrowsableAttribute(true)]
+public TUNNEL_TYPE TunnelType { get; }
+```
+
+**VB**<br />
+``` VB
+<BrowsableAttribute(true)>
+Public ReadOnly Property TunnelType As TUNNEL_TYPE
+	Get
+```
+
+
+#### Return Value
+Type: <a href="T_DataTools_Interop_Network_TUNNEL_TYPE">TUNNEL_TYPE</a><br />A <a href="T_DataTools_Interop_Network_TUNNEL_TYPE">TUNNEL_TYPE</a> value.
+
+## See Also
+
+
+#### Reference
+<a href="T_DataTools_Interop_Network_NetworkAdapter">NetworkAdapter Class</a><br /><a href="N_DataTools_Interop_Network">DataTools.Interop.Network Namespace</a><br />

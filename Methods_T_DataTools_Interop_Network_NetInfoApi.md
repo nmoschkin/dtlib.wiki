@@ -5,7 +5,9 @@ The <a href="T_DataTools_Interop_Network_NetInfoApi">NetInfoApi</a> type exposes
 
 
 ## Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_DataTools_Interop_Network_NetInfoApi_EnumGroups">EnumGroups</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_DataTools_Interop_Network_NetInfoApi_CurrentUserFullName">CurrentUserFullName</a></td><td>
+Return the current user's full display name</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_DataTools_Interop_Network_NetInfoApi_CurrentUserName">CurrentUserName</a></td><td>
+Return the username for the current user</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_DataTools_Interop_Network_NetInfoApi_EnumGroups">EnumGroups</a></td><td>
 Enumerates the groups on a system.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_DataTools_Interop_Network_NetInfoApi_EnumLocalGroups">EnumLocalGroups</a></td><td>
 Enumerates local groups for the specified computer.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_DataTools_Interop_Network_NetInfoApi_EnumServers">EnumServers</a></td><td>
 Enumerates all computers visible to the specified computer on the specified domain.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_DataTools_Interop_Network_NetInfoApi_EnumUsers11">EnumUsers11</a></td><td>

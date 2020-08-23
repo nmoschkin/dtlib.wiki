@@ -1,0 +1,23 @@
+# SortColumn Methods
+ 
+
+The <a href="T_DataTools_Interop_Native_SortColumn">SortColumn</a> type exposes the following members.
+
+
+## Methods
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DataTools_Interop_Native_SortColumn_Equals">Equals</a></td><td>
+Determines if this object is equal to another.
+ (Overrides <a href="https://docs.microsoft.com/dotnet/api/system.valuetype.equals#System_ValueType_Equals_System_Object_" target="_blank">ValueType.Equals(Object)</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DataTools_Interop_Native_SortColumn_GetHashCode">GetHashCode</a></td><td>
+Generates a nearly unique hashcode for this structure.
+ (Overrides <a href="https://docs.microsoft.com/dotnet/api/system.valuetype.gethashcode#System_ValueType_GetHashCode" target="_blank">ValueType.GetHashCode()</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.object.gettype#System_Object_GetType" target="_blank">GetType</a></td><td>
+Gets the <a href="https://docs.microsoft.com/dotnet/api/system.type" target="_blank">Type</a> of the current instance.
+ (Inherited from <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.valuetype.tostring#System_ValueType_ToString" target="_blank">ToString</a></td><td>
+Returns the fully qualified type name of this instance.
+ (Inherited from <a href="https://docs.microsoft.com/dotnet/api/system.valuetype" target="_blank">ValueType</a>.)</td></tr></table>&nbsp;
+<a href="#sortcolumn-methods">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_DataTools_Interop_Native_SortColumn">SortColumn Structure</a><br /><a href="N_DataTools_Interop_Native">DataTools.Interop.Native Namespace</a><br />

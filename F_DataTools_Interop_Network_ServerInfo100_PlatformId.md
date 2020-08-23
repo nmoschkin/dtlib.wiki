@@ -1,0 +1,28 @@
+# ServerInfo100.PlatformId Field
+ 
+
+Platform Id
+
+**Namespace:**&nbsp;<a href="N_DataTools_Interop_Network">DataTools.Interop.Network</a><br />**Assembly:**&nbsp;DTInterop (in DTInterop.dll) Version: 4.0.2015.905 (4.0.2015.905)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public int PlatformId
+```
+
+**VB**<br />
+``` VB
+Public PlatformId As Integer
+```
+
+
+#### Field Value
+Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_blank">Int32</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_DataTools_Interop_Network_ServerInfo100">ServerInfo100 Structure</a><br /><a href="N_DataTools_Interop_Network">DataTools.Interop.Network Namespace</a><br />

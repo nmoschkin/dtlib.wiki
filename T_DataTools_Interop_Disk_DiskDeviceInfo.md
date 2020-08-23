@@ -1,7 +1,7 @@
 # DiskDeviceInfo Class
  
 
-An object that represents a physical disk, virtual disk, or volume on the system.
+An object that represents a disk or volume device on the system.
 
 
 ## Inheritance Hierarchy

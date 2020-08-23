@@ -26,6 +26,9 @@ Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_bl
 #### Return Value
 Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_blank">Boolean</a><br />
 
+#### Implements
+<a href="P_DataTools_Interop_Printers_IPaperType_IsMetric">IPaperType.IsMetric</a><br />
+
 ## Remarks
 
 

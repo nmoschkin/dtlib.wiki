@@ -9,7 +9,7 @@ Enumerate users into a USER_INFO_11 structure.
 
 **C#**<br />
 ``` C#
-public static NetInfoApi.UserInfo11[] EnumUsers11(
+public static UserInfo11[] EnumUsers11(
 	string machine = null
 )
 ```
@@ -18,7 +18,7 @@ public static NetInfoApi.UserInfo11[] EnumUsers11(
 ``` VB
 Public Shared Function EnumUsers11 ( 
 	Optional machine As String = Nothing
-) As NetInfoApi.UserInfo11()
+) As UserInfo11()
 ```
 
 
@@ -26,7 +26,7 @@ Public Shared Function EnumUsers11 (
 &nbsp;<dl><dt>machine (Optional)</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">System.String</a><br />Computer on which to perform the enumeration. If this parameter is null, the local machine is assumed.</dd></dl>
 
 #### Return Value
-Type: <a href="T_DataTools_Interop_Network_NetInfoApi_UserInfo11">NetInfoApi.UserInfo11</a>[]<br />
+Type: <a href="T_DataTools_Interop_Network_UserInfo11">UserInfo11</a>[]<br />
 
 ## Remarks
 

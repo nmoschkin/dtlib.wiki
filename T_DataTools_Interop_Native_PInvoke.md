@@ -1,7 +1,7 @@
 # PInvoke Class
  
 
-\[Missing <summary> documentation for "T:DataTools.Interop.Native.PInvoke"\]
+A large cross-section of pInvoke-related items
 
 
 ## Inheritance Hierarchy
@@ -37,6 +37,9 @@ Opens the Input Desktop.</td></tr><tr><td>![Public method](media/pubmethod.gif "
 Returns a string that represents the current object.
  (Inherited from <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank">Object</a>.)</td></tr></table>&nbsp;
 <a href="#pinvoke-class">Back to Top</a>
+
+## Remarks
+This class is not well documented.
 
 ## See Also
 

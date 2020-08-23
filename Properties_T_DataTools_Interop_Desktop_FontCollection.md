@@ -11,6 +11,10 @@ Returns the FontInfo object at the specified index.</td></tr><tr><td>![Public pr
 Returns a static collection of all fonts on the system in the default character set.</td></tr></table>&nbsp;
 <a href="#fontcollection-properties">Back to Top</a>
 
+## Explicit Interface Implementations
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Explicit interface implementation](media/pubinterface.gif "Explicit interface implementation")![Private property](media/privproperty.gif "Private property")</td><td><a href="P_DataTools_Interop_Desktop_FontCollection_System_Collections_Generic_ICollection{DataTools_Interop_Desktop_FontInfo}_IsReadOnly">ICollection(FontInfo).IsReadOnly</a></td><td /></tr></table>&nbsp;
+<a href="#fontcollection-properties">Back to Top</a>
+
 ## See Also
 
 

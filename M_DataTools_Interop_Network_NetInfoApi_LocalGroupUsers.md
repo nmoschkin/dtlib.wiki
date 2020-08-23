@@ -12,7 +12,7 @@ Gets the members of the specified local group on the specified machine.
 public static string[] LocalGroupUsers(
 	string computer,
 	string group,
-	NetInfoApi.SidUsage SidType = NetInfoApi.SidUsage.SidTypeUser
+	SidUsage SidType = SidUsage.SidTypeUser
 )
 ```
 
@@ -21,13 +21,13 @@ public static string[] LocalGroupUsers(
 Public Shared Function LocalGroupUsers ( 
 	computer As String,
 	group As String,
-	Optional SidType As NetInfoApi.SidUsage = NetInfoApi.SidUsage.SidTypeUser
+	Optional SidType As SidUsage = SidUsage.SidTypeUser
 ) As String()
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>computer</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">System.String</a><br />The computer for which to retrieve the information.</dd><dt>group</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">System.String</a><br />The name of the group to enumerate.</dd><dt>SidType (Optional)</dt><dd>Type: <a href="T_DataTools_Interop_Network_NetInfoApi_SidUsage">DataTools.Interop.Network.NetInfoApi.SidUsage</a><br />The type of group members to return.</dd></dl>
+&nbsp;<dl><dt>computer</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">System.String</a><br />The computer for which to retrieve the information.</dd><dt>group</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">System.String</a><br />The name of the group to enumerate.</dd><dt>SidType (Optional)</dt><dd>Type: <a href="T_DataTools_Interop_Network_SidUsage">DataTools.Interop.Network.SidUsage</a><br />The type of group members to return.</dd></dl>
 
 #### Return Value
 Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">String</a>[]<br />A list of group member names.

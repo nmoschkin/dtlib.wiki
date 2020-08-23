@@ -2,7 +2,7 @@
  
 
 
-Enumerate all network devices installed and recognized by the system. For much more detailed information about network devices, use the managed <a href="T_DataTools_Interop_Network_AdapterWrap_AdaptersCollection">AdapterWrap.AdaptersCollection</a> object in this assembly. This function is used internally by that object.
+Enumerate all network devices installed and recognized by the system. For much more detailed information about network devices, use the managed <a href="T_DataTools_Interop_Network_AdaptersCollection">AdaptersCollection</a> object in this assembly. This function is used internally by that object.
 
 
 **Namespace:**&nbsp;<a href="N_DataTools_Interop">DataTools.Interop</a><br />**Assembly:**&nbsp;DTInterop (in DTInterop.dll) Version: 4.0.2015.905 (4.0.2015.905)

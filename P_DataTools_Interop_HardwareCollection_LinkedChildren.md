@@ -1,7 +1,7 @@
 # HardwareCollection.LinkedChildren Property 
  
 
-For hierarchical compatibility, returns the members of this collection instance.
+For the heirarchical data arrangement, returns the members of this collection instance.
 
 **Namespace:**&nbsp;<a href="N_DataTools_Interop">DataTools.Interop</a><br />**Assembly:**&nbsp;DTInterop (in DTInterop.dll) Version: 4.0.2015.905 (4.0.2015.905)
 

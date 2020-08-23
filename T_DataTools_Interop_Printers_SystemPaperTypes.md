@@ -1,7 +1,7 @@
 # SystemPaperTypes Class
  
 
-\[Missing <summary> documentation for "T:DataTools.Interop.Printers.SystemPaperTypes"\]
+Represents a collection of all known system paper types
 
 
 ## Inheritance Hierarchy

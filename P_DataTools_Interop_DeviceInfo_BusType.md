@@ -9,22 +9,22 @@ Returns the type of bus that the device is hosted on.
 
 **C#**<br />
 ``` C#
-public DevPropDialog.BusType BusType { get; set; }
+public BusType BusType { get; set; }
 ```
 
 **VB**<br />
 ``` VB
-Public Property BusType As DevPropDialog.BusType
+Public Property BusType As BusType
 	Get
 	Set
 ```
 
 
 #### Property Value
-Type: <a href="T_DataTools_Interop_Native_DevPropDialog_BusType">DevPropDialog.BusType</a><br />
+Type: <a href="T_DataTools_Interop_Native_BusType">BusType</a><br />
 
 #### Return Value
-Type: <a href="T_DataTools_Interop_Native_DevPropDialog_BusType">DevPropDialog.BusType</a><br />
+Type: <a href="T_DataTools_Interop_Native_BusType">BusType</a><br />
 
 ## Remarks
 

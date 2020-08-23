@@ -19,7 +19,7 @@ Public Function UpdateStatus As PrinterStatus
 
 
 #### Return Value
-Type: PrinterStatus
+Type: <a href="T_DataTools_Interop_Printers_PrinterStatus">PrinterStatus</a>
 
 ## Remarks
 

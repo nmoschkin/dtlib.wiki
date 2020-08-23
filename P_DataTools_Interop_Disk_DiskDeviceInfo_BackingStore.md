@@ -1,7 +1,7 @@
 # DiskDeviceInfo.BackingStore Property 
  
 
-Contains a list of VHD/VHDX files that make up this virtual hard drive.
+Contains a list of VHD/VHDX files that make up a virtual hard drive.
 
 **Namespace:**&nbsp;<a href="N_DataTools_Interop_Disk">DataTools.Interop.Disk</a><br />**Assembly:**&nbsp;DTInterop (in DTInterop.dll) Version: 4.0.2015.905 (4.0.2015.905)
 

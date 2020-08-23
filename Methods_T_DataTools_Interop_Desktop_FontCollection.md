@@ -22,6 +22,10 @@ Returns a string that represents the current object.
  (Inherited from <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank">Object</a>.)</td></tr></table>&nbsp;
 <a href="#fontcollection-methods">Back to Top</a>
 
+## Explicit Interface Implementations
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Explicit interface implementation](media/pubinterface.gif "Explicit interface implementation")![Private method](media/privmethod.gif "Private method")</td><td><a href="M_DataTools_Interop_Desktop_FontCollection_System_Collections_Generic_ICollection{DataTools_Interop_Desktop_FontInfo}_Add">ICollection(FontInfo).Add</a></td><td /></tr><tr><td>![Explicit interface implementation](media/pubinterface.gif "Explicit interface implementation")![Private method](media/privmethod.gif "Private method")</td><td><a href="M_DataTools_Interop_Desktop_FontCollection_System_Collections_Generic_ICollection{DataTools_Interop_Desktop_FontInfo}_Clear">ICollection(FontInfo).Clear</a></td><td /></tr><tr><td>![Explicit interface implementation](media/pubinterface.gif "Explicit interface implementation")![Private method](media/privmethod.gif "Private method")</td><td><a href="M_DataTools_Interop_Desktop_FontCollection_System_Collections_IEnumerable_GetEnumerator">IEnumerable.GetEnumerator</a></td><td /></tr><tr><td>![Explicit interface implementation](media/pubinterface.gif "Explicit interface implementation")![Private method](media/privmethod.gif "Private method")</td><td><a href="M_DataTools_Interop_Desktop_FontCollection_System_Collections_Generic_ICollection{DataTools_Interop_Desktop_FontInfo}_Remove">ICollection(FontInfo).Remove</a></td><td /></tr></table>&nbsp;
+<a href="#fontcollection-methods">Back to Top</a>
+
 ## See Also
 
 

@@ -26,6 +26,9 @@ Type: UniSize<br />
 #### Return Value
 Type: UniSize<br />
 
+#### Implements
+<a href="P_DataTools_Interop_Printers_IPaperType_Size">IPaperType.Size</a><br />
+
 ## Remarks
 
 

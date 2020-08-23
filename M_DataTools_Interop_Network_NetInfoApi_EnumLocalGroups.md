@@ -9,7 +9,7 @@ Enumerates local groups for the specified computer.
 
 **C#**<br />
 ``` C#
-public static NetInfoApi.LocalGroupInfo1[] EnumLocalGroups(
+public static LocalGroupInfo1[] EnumLocalGroups(
 	string computer
 )
 ```
@@ -18,7 +18,7 @@ public static NetInfoApi.LocalGroupInfo1[] EnumLocalGroups(
 ``` VB
 Public Shared Function EnumLocalGroups ( 
 	computer As String
-) As NetInfoApi.LocalGroupInfo1()
+) As LocalGroupInfo1()
 ```
 
 
@@ -26,7 +26,7 @@ Public Shared Function EnumLocalGroups (
 &nbsp;<dl><dt>computer</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">System.String</a><br />The computer to enumerate.</dd></dl>
 
 #### Return Value
-Type: <a href="T_DataTools_Interop_Network_NetInfoApi_LocalGroupInfo1">NetInfoApi.LocalGroupInfo1</a>[]<br />An array of LocalGroupInfo1 structures.
+Type: <a href="T_DataTools_Interop_Network_LocalGroupInfo1">LocalGroupInfo1</a>[]<br />An array of LocalGroupInfo1 structures.
 
 ## Remarks
 

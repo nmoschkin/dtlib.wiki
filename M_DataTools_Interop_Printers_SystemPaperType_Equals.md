@@ -23,10 +23,13 @@ Public Function Equals (
 
 
 #### Parameters
-&nbsp;<dl><dt>other</dt><dd>Type: IPaperType<br />\[Missing <param name="other"/> documentation for "M:DataTools.Interop.Printers.SystemPaperType.Equals(DataTools.Interop.Printers.IPaperType)"\]</dd></dl>
+&nbsp;<dl><dt>other</dt><dd>Type: <a href="T_DataTools_Interop_Printers_IPaperType">DataTools.Interop.Printers.IPaperType</a><br />\[Missing <param name="other"/> documentation for "M:DataTools.Interop.Printers.SystemPaperType.Equals(DataTools.Interop.Printers.IPaperType)"\]</dd></dl>
 
 #### Return Value
 Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_blank">Boolean</a><br />
+
+#### Implements
+<a href="M_DataTools_Interop_Printers_IPaperType_Equals">IPaperType.Equals(IPaperType)</a><br />
 
 ## Remarks
 

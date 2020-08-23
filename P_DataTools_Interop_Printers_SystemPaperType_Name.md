@@ -26,6 +26,9 @@ Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_bla
 #### Return Value
 Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">String</a><br />
 
+#### Implements
+<a href="P_DataTools_Interop_Printers_IPaperType_Name">IPaperType.Name</a><br />
+
 ## Remarks
 
 

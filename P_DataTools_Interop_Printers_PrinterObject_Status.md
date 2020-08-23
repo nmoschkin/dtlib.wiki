@@ -20,10 +20,10 @@ Public ReadOnly Property Status As PrinterStatus
 
 
 #### Property Value
-Type: PrinterStatus<br />
+Type: <a href="T_DataTools_Interop_Printers_PrinterStatus">PrinterStatus</a><br />
 
 #### Return Value
-Type: PrinterStatus<br />
+Type: <a href="T_DataTools_Interop_Printers_PrinterStatus">PrinterStatus</a><br />
 
 ## Remarks
 

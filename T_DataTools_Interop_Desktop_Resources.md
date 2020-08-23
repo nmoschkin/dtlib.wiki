@@ -1,7 +1,7 @@
 # Resources Class
  
 
-A static utility class for resource libraries.
+Tools for retrieving system and individual EXE/DLL resources, and converting resources to WPF format.
 
 
 ## Inheritance Hierarchy
@@ -55,7 +55,7 @@ Loads a string resource from the given library at the specified resource identif
 Creates a System.Drawing.Bitmap image from a WPF source.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_DataTools_Interop_Desktop_Resources_MakeDIBSection">MakeDIBSection</a></td><td>
 Create a writable device-independent bitmap from the specified image.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_DataTools_Interop_Desktop_Resources_MakeWPFImage">MakeWPFImage(Bitmap, IntPtr, Double, Double, Boolean)</a></td><td>
 Creates a WPF BitmapSource from a Bitmap.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_DataTools_Interop_Desktop_Resources_MakeWPFImage_1">MakeWPFImage(Icon, IntPtr, Double, Double, Boolean)</a></td><td>
-Creates a WPF BitmapSource from an Icon.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_DataTools_Interop_Desktop_Resources_ParseResourceFilename">ParseResourceFilename</a></td><td>
+Creates a WPF BitmapSource from a Bitmap.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_DataTools_Interop_Desktop_Resources_ParseResourceFilename">ParseResourceFilename</a></td><td>
 Parses a resource filename and attempts to distill a valid absolute file path and optional resource identifier from the input string.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.object.tostring#System_Object_ToString" target="_blank">ToString</a></td><td>
 Returns a string that represents the current object.
  (Inherited from <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank">Object</a>.)</td></tr></table>&nbsp;

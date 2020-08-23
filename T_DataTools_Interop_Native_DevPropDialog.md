@@ -1,7 +1,7 @@
 # DevPropDialog Class
  
 
-\[Missing <summary> documentation for "T:DataTools.Interop.Native.DevPropDialog"\]
+Device properties dialog
 
 
 ## Inheritance Hierarchy

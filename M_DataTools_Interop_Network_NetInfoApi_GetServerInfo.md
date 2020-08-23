@@ -11,7 +11,7 @@ Gets network information for the specified computer.
 ``` C#
 public static void GetServerInfo(
 	string computer,
-	ref NetInfoApi.ServerInfo101 info
+	ref ServerInfo101 info
 )
 ```
 
@@ -19,13 +19,13 @@ public static void GetServerInfo(
 ``` VB
 Public Shared Sub GetServerInfo ( 
 	computer As String,
-	ByRef info As NetInfoApi.ServerInfo101
+	ByRef info As ServerInfo101
 )
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>computer</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">System.String</a><br />Computer for which to retrieve the information.</dd><dt>info</dt><dd>Type: <a href="T_DataTools_Interop_Network_NetInfoApi_ServerInfo101">DataTools.Interop.Network.NetInfoApi.ServerInfo101</a><br />A ServerInfo101 structure that receives the information.</dd></dl>
+&nbsp;<dl><dt>computer</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">System.String</a><br />Computer for which to retrieve the information.</dd><dt>info</dt><dd>Type: <a href="T_DataTools_Interop_Network_ServerInfo101">DataTools.Interop.Network.ServerInfo101</a><br />A ServerInfo101 structure that receives the information.</dd></dl>
 
 ## Remarks
 

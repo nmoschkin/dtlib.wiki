@@ -20,10 +20,10 @@ Public ReadOnly Property DevMode As DeviceMode
 
 
 #### Property Value
-Type: DeviceMode<br />
+Type: <a href="T_DataTools_Interop_Printers_DeviceMode">DeviceMode</a><br />
 
 #### Return Value
-Type: DeviceMode<br />
+Type: <a href="T_DataTools_Interop_Printers_DeviceMode">DeviceMode</a><br />
 
 ## Remarks
 

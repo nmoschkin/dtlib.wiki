@@ -9,7 +9,7 @@ For Windows 8, retrieves the user's Microsoft login account information.
 
 **C#**<br />
 ``` C#
-public static NetInfoApi.UserInfo24[] EnumUsers24(
+public static UserInfo24[] EnumUsers24(
 	string machine = null
 )
 ```
@@ -18,7 +18,7 @@ public static NetInfoApi.UserInfo24[] EnumUsers24(
 ``` VB
 Public Shared Function EnumUsers24 ( 
 	Optional machine As String = Nothing
-) As NetInfoApi.UserInfo24()
+) As UserInfo24()
 ```
 
 
@@ -26,7 +26,7 @@ Public Shared Function EnumUsers24 (
 &nbsp;<dl><dt>machine (Optional)</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">System.String</a><br />Computer on which to perform the enumeration. If this parameter is null, the local machine is assumed.</dd></dl>
 
 #### Return Value
-Type: <a href="T_DataTools_Interop_Network_NetInfoApi_UserInfo24">NetInfoApi.UserInfo24</a>[]<br />
+Type: <a href="T_DataTools_Interop_Network_UserInfo24">UserInfo24</a>[]<br />
 
 ## Remarks
 

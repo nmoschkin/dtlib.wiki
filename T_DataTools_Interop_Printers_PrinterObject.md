@@ -32,7 +32,8 @@ gets or sets the printer's attributes.</td></tr><tr><td>![Public property](media
 This printer's average pages per minute.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DataTools_Interop_Printers_PrinterObject_cJobs">cJobs</a></td><td>
 The number of printer jobs in this printer's queue.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DataTools_Interop_Printers_PrinterObject_Comment">Comment</a></td><td>
 Gets a brief desecription of the printer.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DataTools_Interop_Printers_PrinterObject_Datatype">Datatype</a></td><td>
-Gets or sets a string that specifies the data type used to record the print job.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DataTools_Interop_Printers_PrinterObject_DefaultPriority">DefaultPriority</a></td><td>
+Gets or sets a string that specifies the data type used to record the print job.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_DataTools_Interop_Printers_PrinterObject_DefaultPrinterName">DefaultPrinterName</a></td><td>
+Returns the name of the default printer</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DataTools_Interop_Printers_PrinterObject_DefaultPriority">DefaultPriority</a></td><td>
 The default priority value assigned to each print job.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DataTools_Interop_Printers_PrinterObject_DevMode">DevMode</a></td><td>
 Gets the device mode object that reports on and controls further aspect of the printer's current configuration.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DataTools_Interop_Printers_PrinterObject_DriverName">DriverName</a></td><td>
 Returns the name of the printer driver.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DataTools_Interop_Printers_PrinterObject_HighestResolution">HighestResolution</a></td><td>
@@ -66,7 +67,9 @@ Determines whether the specified object is equal to the current object.
  (Inherited from <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_DataTools_Interop_Printers_PrinterObject_GetDefaultPrinter">GetDefaultPrinter</a></td><td>
 Returns the default printer for the system.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.object.gethashcode#System_Object_GetHashCode" target="_blank">GetHashCode</a></td><td>
 Serves as the default hash function.
- (Inherited from <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.object.gettype#System_Object_GetType" target="_blank">GetType</a></td><td>
+ (Inherited from <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_DataTools_Interop_Printers_PrinterObject_GetPrintableArea">GetPrintableArea</a></td><td>
+Get the printable area of the page</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_DataTools_Interop_Printers_PrinterObject_GetPrinterInfoObject">GetPrinterInfoObject</a></td><td>
+Get PrinterObject by name</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.object.gettype#System_Object_GetType" target="_blank">GetType</a></td><td>
 Gets the <a href="https://docs.microsoft.com/dotnet/api/system.type" target="_blank">Type</a> of the current instance.
  (Inherited from <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank">Object</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.object.memberwiseclone#System_Object_MemberwiseClone" target="_blank">MemberwiseClone</a></td><td>
 Creates a shallow copy of the current <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank">Object</a>.
@@ -74,6 +77,11 @@ Creates a shallow copy of the current <a href="https://docs.microsoft.com/dotnet
 Select a printer into this object by printer name.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DataTools_Interop_Printers_PrinterObject_SupportsPaperSize">SupportsPaperSize</a></td><td>
 Gets a value indicating that this printer supports this particular paper size.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DataTools_Interop_Printers_PrinterObject_UpdateStatus">UpdateStatus</a></td><td>
 Updates the printer's current status.</td></tr></table>&nbsp;
+<a href="#printerobject-class">Back to Top</a>
+
+## Operators
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_DataTools_Interop_Printers_PrinterObject_op_Explicit">Explicit(String to PrinterObject)</a></td><td>
+Explicitly cast string to PrinterObject</td></tr></table>&nbsp;
 <a href="#printerobject-class">Back to Top</a>
 
 ## Remarks
