@@ -1,7 +1,7 @@
 # Resources Class
  
 
-\[Missing <summary> documentation for "T:DataTools.Interop.Desktop.Resources"\]
+A static utility class for resource libraries.
 
 
 ## Inheritance Hierarchy
