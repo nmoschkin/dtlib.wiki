@@ -76,5 +76,3 @@ from this library, in the near future.
 ### __DTExtended__
 
 DTExtended is a collection of advanced modules including __UnitConverter__ and __BinarySearcher__.  This project is actually do for an intense overhaul as many of its features have become obsoleted or outdated, as well.
-
-
