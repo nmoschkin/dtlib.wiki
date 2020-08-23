@@ -40,7 +40,7 @@
   - [MonitorInfo Class](T_DataTools_Interop_Display_MonitorInfo)
   - [Monitors Class](T_DataTools_Interop_Display_Monitors)
 - **[DataTools.Interop.Network Namespace](N_DataTools_Interop_Network)**
-  - **[AdapterWrap.AdaptersCollection Class](T_DataTools_Interop_Network_AdapterWrap_AdaptersCollection)**
+  - **[AdaptersCollection Class](T_DataTools_Interop_Network_AdaptersCollection)**
   - [AdapterWrap.NetworkAdapter Class](T_DataTools_Interop_Network_AdapterWrap_NetworkAdapter)
   - [IfDefApi Class](T_DataTools_Interop_Network_IfDefApi)
   - [NetInfoApi Class](T_DataTools_Interop_Network_NetInfoApi)
@@ -53,10 +53,5 @@
   - [HidFeatures Class](T_DataTools_Interop_Usb_HidFeatures)
 - **[DataTools.Strings Namespace](N_DataTools_Strings)**
   - [TextTools Class](T_DataTools_Strings_TextTools)
-- **[DataTools.SystemInfo Namespace](N_DataTools_SystemInfo)**
-  - [ArchitectureType Enumeration](T_DataTools_SystemInfo_ArchitectureType)
-  - [FirmwareType Enumeration](T_DataTools_SystemInfo_FirmwareType)
-  - [OSProductType Enumeration](T_DataTools_SystemInfo_OSProductType)
-  - [OSSuiteMask Enumeration](T_DataTools_SystemInfo_OSSuiteMask)
-  - **[OSVERSIONINFOEX Structure](T_DataTools_SystemInfo_OSVERSIONINFOEX)**
-  - [WindowsVersionConstants Enumeration](T_DataTools_SystemInfo_WindowsVersionConstants)
+- **[DataTools.SystemInformation Namespace](N_DataTools_SystemInformation)**
+  - [SysInfo Class](T_DataTools_SystemInformation_SysInfo)
