@@ -1,0 +1,35 @@
+# OSVERSIONINFOEX.IsWindows10 Property 
+ 
+
+Returns true if this version is greater than or equal to Windows 10
+
+**Namespace:**&nbsp;<a href="N_DataTools_SystemInfo">DataTools.SystemInfo</a><br />**Assembly:**&nbsp;DTCore (in DTCore.dll) Version: 3.1.2015.809 (3.1.2015.809)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public bool IsWindows10 { get; }
+```
+
+**VB**<br />
+``` VB
+Public ReadOnly Property IsWindows10 As Boolean
+	Get
+```
+
+
+#### Property Value
+Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_blank">Boolean</a><br />
+
+#### Return Value
+Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_blank">Boolean</a><br />
+
+## Remarks
+
+
+## See Also
+
+
+#### Reference
+<a href="T_DataTools_SystemInfo_OSVERSIONINFOEX">OSVERSIONINFOEX Structure</a><br /><a href="N_DataTools_SystemInfo">DataTools.SystemInfo Namespace</a><br />

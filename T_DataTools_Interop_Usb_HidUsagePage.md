@@ -1,0 +1,31 @@
+# HidUsagePage Enumeration
+ 
+
+Human Interface Device Usage Pages.
+
+**Namespace:**&nbsp;<a href="N_DataTools_Interop_Usb">DataTools.Interop.Usb</a><br />**Assembly:**&nbsp;DTInterop (in DTInterop.dll) Version: 4.0.2015.905 (4.0.2015.905)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public enum HidUsagePage
+```
+
+**VB**<br />
+``` VB
+Public Enumeration HidUsagePage
+```
+
+
+## Members
+&nbsp;<table><tr><th></th><th>Member name</th><th>Value</th><th>Description</th></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.Undefined">**Undefined**</td><td>0</td><td>Undefined</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.GenericDesktopControls">**GenericDesktopControls**</td><td>1</td><td>Generic Desktop Controls</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.SimulationControls">**SimulationControls**</td><td>2</td><td>Simulation Controls</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.VRControls">**VRControls**</td><td>3</td><td>VR Controls</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.SportControls">**SportControls**</td><td>4</td><td>Sport Controls</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.GameControls">**GameControls**</td><td>5</td><td>Game Controls</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.GenericDeviceControls">**GenericDeviceControls**</td><td>6</td><td>Generic Device Controls</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.KeyboardKeypad">**KeyboardKeypad**</td><td>7</td><td>Keyboard/Keypad</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.LEDs">**LEDs**</td><td>8</td><td>LEDs</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.Button">**Button**</td><td>9</td><td>Button</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.Ordinal">**Ordinal**</td><td>10</td><td>Ordinal</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.Telephony">**Telephony**</td><td>11</td><td>Telephony</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.Consumer">**Consumer**</td><td>12</td><td>Consumer</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.Digitizer">**Digitizer**</td><td>13</td><td>Digitizer</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.Reserved">**Reserved**</td><td>14</td><td>Reserved</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.PIDPage">**PIDPage**</td><td>15</td><td>PID Page</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.Unicode">**Unicode**</td><td>16</td><td>Unicode</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.Reserved1Begin">**Reserved1Begin**</td><td>17</td><td>Beginning of First Reserved Block</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.Reserved1End">**Reserved1End**</td><td>19</td><td>End of First Reserved Block</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.AlphanumericDisplay">**AlphanumericDisplay**</td><td>20</td><td>Alphanumeric Display</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.Reserved2Begin">**Reserved2Begin**</td><td>21</td><td>Beginning of Second Reserved Block</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.Reserved2End">**Reserved2End**</td><td>63</td><td>End of Second Reserved Block</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.MedicalInstruments">**MedicalInstruments**</td><td>64</td><td>Medical Instruments</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.Reserved3Begin">**Reserved3Begin**</td><td>65</td><td>Beginning of Third Reserved Block</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.Reserved3End">**Reserved3End**</td><td>127</td><td>End of Third Reserved Block</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.MonitorDevice1">**MonitorDevice1**</td><td>128</td><td>Monitor Device</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.MonitorDevice2">**MonitorDevice2**</td><td>129</td><td>Monitor Device</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.MonitorDevice3">**MonitorDevice3**</td><td>130</td><td>Monitor Device</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.MonitorDevice4">**MonitorDevice4**</td><td>131</td><td>Monitor Device</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.PowerDevice1">**PowerDevice1**</td><td>132</td><td>Power Device</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.PowerDevice2">**PowerDevice2**</td><td>133</td><td>Power Device</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.PowerDevice3">**PowerDevice3**</td><td>134</td><td>Power Device</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.PowerDevice4">**PowerDevice4**</td><td>135</td><td>Power Device</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.Reserved4Begin">**Reserved4Begin**</td><td>136</td><td>Beginning of Fourth Reserved Block</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.Reserved4End">**Reserved4End**</td><td>139</td><td>End of Fourth Reserved Block</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.BarCodeScanner">**BarCodeScanner**</td><td>140</td><td>Bar Code Scanner</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.Scale">**Scale**</td><td>141</td><td>Scale</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.MagneticStripeReadingDevice">**MagneticStripeReadingDevice**</td><td>142</td><td>Magnetic Stripe Reading (MSR) Device</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.PointOfSale">**PointOfSale**</td><td>143</td><td>Point of Sale pages</td></tr><tr><td /><td target="F:DataTools.Interop.Usb.HidUsagePage.CameraControl">**CameraControl**</td><td>144</td><td>Camera Control</td></tr></table>
+
+## Remarks
+Source: USB Consortium, HID 1.1 spec.
+
+## See Also
+
+
+#### Reference
+<a href="N_DataTools_Interop_Usb">DataTools.Interop.Usb Namespace</a><br />

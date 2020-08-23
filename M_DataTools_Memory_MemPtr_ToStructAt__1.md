@@ -1,0 +1,43 @@
+# MemPtr.ToStructAt(*T*) Method 
+ 
+
+Converts the contents of an unmanaged pointer at the specified byte index into a structure.
+
+**Namespace:**&nbsp;<a href="N_DataTools_Memory">DataTools.Memory</a><br />**Assembly:**&nbsp;DTCore (in DTCore.dll) Version: 3.1.2015.809 (3.1.2015.809)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public T ToStructAt<T>(
+	IntPtr byteIndex
+)
+where T : struct, new()
+
+```
+
+**VB**<br />
+``` VB
+Public Function ToStructAt(Of T As {Structure, New}) ( 
+	byteIndex As IntPtr
+) As T
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>byteIndex</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.intptr" target="_blank">System.IntPtr</a><br />The byte index relative to the pointer at which to begin copying.</dd></dl>
+
+#### Type Parameters
+&nbsp;<dl><dt>T</dt><dd>The type of structure requested.</dd></dl>
+
+#### Return Value
+Type: *T*<br />New instance of T.
+
+## Remarks
+
+
+## See Also
+
+
+#### Reference
+<a href="T_DataTools_Memory_MemPtr">MemPtr Structure</a><br /><a href="N_DataTools_Memory">DataTools.Memory Namespace</a><br />

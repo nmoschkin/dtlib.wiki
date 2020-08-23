@@ -1,0 +1,32 @@
+# StringBlob.AddString Method 
+ 
+
+Add a string to the end of the collection.
+
+**Namespace:**&nbsp;<a href="N_DataTools_Memory">DataTools.Memory</a><br />**Assembly:**&nbsp;DTCore (in DTCore.dll) Version: 3.1.2015.809 (3.1.2015.809)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public void AddString(
+	string value
+)
+```
+
+**VB**<br />
+``` VB
+Public Sub AddString ( 
+	value As String
+)
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>value</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">System.String</a><br />The string to add.</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_DataTools_Memory_StringBlob">StringBlob Class</a><br /><a href="N_DataTools_Memory">DataTools.Memory Namespace</a><br />
