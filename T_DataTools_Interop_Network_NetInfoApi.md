@@ -1,7 +1,7 @@
 # NetInfoApi Class
  
 
-\[Missing <summary> documentation for "T:DataTools.Interop.Network.NetInfoApi"\]
+Retrieve information about the local network, users, and groups.
 
 
 ## Inheritance Hierarchy
