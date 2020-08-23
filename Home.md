@@ -1,23 +1,39 @@
-# Welcome to DataTools.MessageBoxEx
+# The DataTools Desktop Utility Library
+## Version 4.2
+### A general memory, hardware, math, text and utility library.
 
-DataTools.MessageBoxEx is a highly customizable replacement for the system MessageBox class for both WPF and WinForms applications. It is intended to look and behave as closely as possible to the native MessageBox.
+An extensive low-level and hardware utility library featuring a number of useful classes and structures built in Visual Basic .NET and MSIL.
+
+## The Pieces
+
+### __DTCore__ 
+
+DTCore is heavily coded in IL on the backend, with VB.NET on the front using __ILSupport__.
+
+This module features VB.NET language-specific indexed accessor properties for __MemPtr__, __SafePtr__, and __Blob__.  These tools can directly interface with unmanaged memory and pinned GCHandles to quickly manipulate data at the byte-level for just about any kind of blittable object.  
+
+These classes **CAN** be used in C#, but since the C# language does not support properties with indexers, the functions will appear in Intellisense by their internal 'magic' names.  For example, a property called __ByteAt(index As Integer)__ will appear in C# as two separate functions: __byte get_ByteAt(int index)__ and __void set_ByteAt(int index, byte value)__.
+
+These classes were written with VB.NET developers in mind, since the VB.NET language specification does not define any method by which to utilize pointers or unsafe calls.
+These classes help VB.NET developers do with greater ease things that C# developers take for granted, often more conveniently so.  Some of the features of these classes may also be of interest to C# and F# developers because they make working with unmanaged memory (and memory buffers, in general) a bit more concise and monolithic.
+
+### __DTInterop__ 
+
+DTInterop is an extensive OS and hardware library for Windows Desktop, written in VB.NET using __DTCore__ as the backbone for its many interop functions.
+
+This module is of more universal appeal to all .NET developers, regardless of the language used.
+ 
+### __DTMath__
+
+DTMath is an extended miscellaneous mathemetics library, including working with polar coordinates and an extensive color space math calculation library. 
+This module is a bit outdated and some parts that were unfinished will probably never be finished or will be done a different way, so components may be added or removed
+from this library, in the near future.
+  
+### __DTExtended__
+
+DTExtended is a collection of advanced modules including __UnitConverter__ and __BinarySearcher__.  This project is actually do for an intense overhaul as many of its features have become obsoleted or outdated, as well.
+
+  * Note, running the examples **will** require you to run Visual Studio as Administrator.
 
 
 
-## Features
-
-Some of the features of this class are:
-&nbsp;<ul><li>
-_ContentLayout.content_ - Use the content layout file to manage the conceptual content in the project and define its layout in the table of contents.</li><li>
-The _.\media_ folder - Place images in this folder that you will reference from conceptual content using `medialLink` or `mediaLinkInline` elements. If you will not have any images in the file, you may remove this folder.</li><li>
-The _.\icons_ folder - This contains a default logo for the help file. You may replace it or remove it and the folder if not wanted. If removed or if you change the file name, update the **Transform Args** project properties page by removing or changing the filename in the `logoFile` transform argument. Note that unlike images referenced from conceptual topics, the logo file should have its **BuildAction** property set to `Content`.</li><li>
-The _.\Content_ folder - Use this to store your conceptual topics. You may name the files and organize them however you like. One suggestion is to lay the files out on disk as you have them in the content layout file as shown in this project but the choice is yours. Files can be added via the Solution Explorer or from within the content layout file editor. Files must appear in the content layout file in order to be compiled into the help file.</li></ul>&nbsp;
-See the **Conceptual Content** topics in the Sandcastle Help File Builder's help file for more information. See the **Sandcastle MAML Guide** for details on Microsoft Assistance Markup Language (MAML) which is used to create these topics.
-
-
-
-## See Also
-
-
-#### Other Resources
-<a href="629646a5-2dfd-44b6-9ef2-79b362b85c7b">Version History</a><br />
