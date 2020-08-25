@@ -1,7 +1,7 @@
 # IconImage Class
  
 
-Represents an entire icon image file.
+Represents an entire icon image file.  This object will let you read **and** create icons.  Add any appropriately-sized image to the Entries collection of a new, empty instance of the IconImage class, and then save the file as a new icon. 
 
 
 ## Inheritance Hierarchy
